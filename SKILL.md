@@ -1,7 +1,7 @@
 ---
 name: nrp-proposal
 description: >
-  Executable run plan (noizu.run-plan/v1) that produces a client-ready proposal, SOW,
+  Executable run plan (nrp.run-plan/v1) that produces a client-ready proposal, SOW,
   bid, or RFP response: scope with explicit exclusions, deliverables each carrying a
   testable acceptance criterion, a priced investment whose math is machine-checked,
   assumptions with change controls, and a recorded submission — gated by bundled
@@ -17,7 +17,7 @@ price nobody can reconstruct from scope, an unstated assumption that becomes a d
 or a document that never actually gets sent. This plan makes the artifact set
 repeatable and evidence-backed.
 
-The normative contract is `plan.yaml` (schema `noizu.run-plan/v1`). The runner validates
+The normative contract is `plan.yaml` (schema `nrp.run-plan/v1`). The runner validates
 it, collects inputs, executes steps in order, enforces milestone gates, and supports
 crash-safe resume.
 

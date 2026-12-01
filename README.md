@@ -1,6 +1,6 @@
 # nrp-proposal
 
-Executable run plan (noizu.run-plan/v1) that produces a client-ready proposal, SOW, bid, or RFP response: scope with explicit exclusions, deliverables each carrying a testable acceptance criterion, a priced investment whose math is machine-checked, assumptions with change controls, and a recorded submission — gated by bundled checkers, crash-safe resumable.
+Executable run plan (nrp.run-plan/v1) that produces a client-ready proposal, SOW, bid, or RFP response: scope with explicit exclusions, deliverables each carrying a testable acceptance criterion, a priced investment whose math is machine-checked, assumptions with change controls, and a recorded submission — gated by bundled checkers, crash-safe resumable.
 
 ## Install
 
